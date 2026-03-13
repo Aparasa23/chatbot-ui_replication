@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: 'Inter', sans-serif;
+  --font-serif: 'Instrument Serif', serif;
+}
+
+body {
+  font-family: var(--font-inter);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-inter {
+  font-family: var(--font-inter);
+}

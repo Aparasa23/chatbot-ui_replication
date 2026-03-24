@@ -9,11 +9,20 @@
     "preview": "vite preview"
   },
   "dependencies": {
+<<<<<<< HEAD
     "clsx": "^2.1.1",
     "lucide-react": "^0.577.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "tailwind-merge": "^3.5.0"
+=======
+    "axios": "^1.13.6",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.0.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwind-merge": "^3.4.0"
+>>>>>>> 7d26faf (Updated)
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.1.17",
